@@ -52,12 +52,16 @@ function titleSize(title: string): number {
 }
 
 /** Read a /public image into a data URI for embedding (satori can't fetch). */
-function thumbDataUri(thumbnailPath: string): string | null {
+async function thumbDataUri(thumbnailPath: string): Promise<string | null> {
   try {
     const abs = path.join(process.cwd(), 'public', thumbnailPath.replace(/^\//, ''));
     const buf = readFileSync(abs);
     const ext = path.extname(abs).toLowerCase();
-    const mime = ext === '.png' ? 'image/png' : ext === '.webp' ? 'image/webp' : 'image/jpeg';
+    // satori can't decode WebP (makeThumbnail emits it), so transcode to PNG.
+    if (ext === '.webp') {
+      return `data:image/png;base64,${(await sharp(buf).png().toBuffer()).toString('base64')}`;
+    }
+    const mime = ext === '.png' ? 'image/png' : 'image/jpeg';
     return `data:${mime};base64,${buf.toString('base64')}`;
   } catch {
     return null;
@@ -76,7 +80,7 @@ export interface OgCardOptions {
 export async function renderOgCard(opts: OgCardOptions): Promise<Buffer> {
   const { eyebrow = 'MATTY STRATTON / SPEAKS', subtitle, badge } = opts;
   const title = opts.title.length > 120 ? `${opts.title.slice(0, 117).trimEnd()}…` : opts.title;
-  const thumb = opts.thumbnailPath ? thumbDataUri(opts.thumbnailPath) : null;
+  const thumb = opts.thumbnailPath ? await thumbDataUri(opts.thumbnailPath) : null;
 
   const leftColumn = h(
     'div',

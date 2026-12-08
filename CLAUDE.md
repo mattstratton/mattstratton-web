@@ -11,12 +11,12 @@ Personal site + blog for mattstratton.com. **Astro 7 + Tailwind CSS v4** (Tailwi
 This repository holds **three independent subprojects**, merged together (with full git history via `git subtree`) for a single place to manage the whole mattstratton.com stack. There is no shared tooling, no npm workspaces, and no shared package.json — each subproject is fully self-contained and needs its own `npm install` run from inside its own directory.
 
 - **`/` (this directory)** — this site, mattstratton.com. See the rest of this file.
-- **`mattstratton-speaking/`** — speaking.mattstratton.com, a separate Astro 7 + Tailwind v4 site with its own `netlify.toml`, `CLAUDE.md`, and Claude Code skills (`add-talk`, `resync-talk-memory`, `transcript-cleanup`). Deliberately different Astro config (`trailingSlash: 'never'`, `build.format: 'file'`) — do not try to unify it with this site's config.
+- **`mattstratton-speaking/`** — speaking.mattstratton.com, a separate Astro 7 + Tailwind v4 site with its own `netlify.toml`, `CLAUDE.md`, and Claude Code skills (`add-talk`, `transcript-cleanup`). Deliberately different Astro config (`trailingSlash: 'never'`, `build.format: 'file'`) — do not try to unify it with this site's config.
 - **`mattstratton-dev-to/`** — manages Matt's dev.to posts via a git-ownership-transfer model (see its own `CLAUDE.md`). Feeds the `crosspost-devto` script (see `scripts/`) that selectively republishes dev.to posts into this site's `/writing/` collection.
 
 A design-system unification (the warm-paper CSS tokens are currently hand-copied between this site and the speaking site, not shared) is a deliberately deferred future project, not part of this merge.
 
-**Claude Code skills note**: `mattstratton-speaking/.claude/skills/` (`add-talk`, `resync-talk-memory`, `transcript-cleanup`) are committed and are discovered correctly from a Claude Code session at this repo's root — confirmed working post-merge, no `cd` workaround needed.
+**Claude Code skills note**: `mattstratton-speaking/.claude/skills/` (`add-talk`, `transcript-cleanup`) are committed and are discovered correctly from a Claude Code session at this repo's root — confirmed working post-merge, no `cd` workaround needed.
 
 **CLAUDE.md discovery**: this repo's root `CLAUDE.md` always loads for a Claude Code session started here; the nested `mattstratton-speaking/CLAUDE.md` and `mattstratton-dev-to/CLAUDE.md` are picked up automatically based on which subdirectory's files are being read or edited — no manual `cd` or extra config needed. Keeping three separate files is intentional, not an oversight: each subproject is a genuinely distinct, self-contained codebase (different stack details, URL rules, content models), so consolidating them into one file would just bloat it with irrelevant detail for whichever subproject a session isn't touching.
 

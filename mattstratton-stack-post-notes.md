@@ -25,7 +25,7 @@ Good opening-paragraph material: the plan file for this whole project is ~130 li
 - North star: **asset ownership and durability** — "every slide, thumbnail, and video reference lives in this repo... should keep working for 15 years."
 - The interesting architectural piece: the slide-image pipeline runs **locally, pre-commit**, never on the deploy host — `originals/*.pdf` (gitignored, full-res) → `optimize` (poppler/ghostscript, 300dpi) → `public/slides/*.pdf` (committed) → `rasterize` → `public/slides/{id}/{n}.webp` (committed, served). Why: static hosts can't run `pdftoppm`/`gs` without root, so doing it locally keeps the actual Netlify build a pure, fast, host-agnostic `astro build`.
 - Numbers: 106 talks (2012–2026), 93 events, 36 videos, 3,684 slide images.
-- Has its own Claude Code skills (`add-talk`, `transcript-cleanup`, `resync-talk-memory`) that turned out to be automatically discoverable from the monorepo root after the merge — no `cd` needed, pleasantly.
+- Has its own Claude Code skills (`add-talk`, `transcript-cleanup`) that turned out to be automatically discoverable from the monorepo root after the merge — no `cd` needed, pleasantly.
 
 ### mattstratton-dev-to
 - Not a website — a small Node/TS project syncing dev.to content with git.

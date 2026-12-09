@@ -18,8 +18,13 @@
 # Root-caused as unreliable rather than fixed; correctness (always deploying
 # real changes) matters more here than skipping the occasional unrelated
 # rebuild, so this site now just builds on every push.
+# The `rm` is load-bearing. Netlify clones the whole monorepo but only installs THIS
+# subproject, and the build ends up loading the root tsconfig.json, whose
+# `extends: astro/tsconfigs/strict` can't resolve without the root's node_modules
+# ("Tsconfig not found astro/tsconfigs/strict", exit code 2). Every deploy failed on that
+# from at least Oct 2026. Netlify builds a throwaway clone, so deleting it is safe.
 [build]
-  command = "npm run build"
+  command = "rm -f ../tsconfig.json && npm run build"
   publish = "dist"
 
 [build.environment]

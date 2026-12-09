@@ -1,7 +1,7 @@
 ---
 title: "Escaping IIoT Pilot Purgatory: Why Your Database Breaks at Scale"
 notistSlug: escaping-iiot-pilot-purgatory-why-your-database-breaks-at-scale
-presentedOn: 2026-12-03T08:00:00
+presentedOn: 2026-12-03T13:30:00
 timezone: America/Los_Angeles
 event: aws-re-invent-2026
 abstractHtml: <p>Seventy-four percent of industrial IoT projects stall somewhere

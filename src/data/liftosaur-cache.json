@@ -1,6 +1,10 @@
 {
-  "fetchedAt": "2026-12-11T05:21:48.538Z",
+  "fetchedAt": "2026-12-12T05:12:09.935Z",
   "records": [
+    {
+      "id": 1797033678381,
+      "text": "2026-12-12 00:01:18 +00:00 / program: \"5/3/1 - 5's PRO + FSL (Strength & Hypertrophy)\" / dayName: \"Week 2 - Day 3 - Deadlift\" / week: 2 / dayInWeek: 3 / duration: 3019s / exercises: {\n  Deadlift / 1x5 235lb, 1x5 267.5lb, 1x5 302.5lb @8.5, 3x5 235lb / warmup: 1x3 135lb, 1x2 185lb / target: 1x5 235lb, 1x5 267.5lb, 1x5 302.5lb @8+, 3x5 235lb\n  Bulgarian Split Squat / 1x5|5 30lb, 1x6|6 30lb, 1x5|5 30lb / target: 3x9 30lb 90s\n}"
+    },
     {
       "id": 1795898660694,
       "text": "2026-11-28 20:44:20 +00:00 / program: \"5/3/1 - 5's PRO + FSL (Strength & Hypertrophy)\" / dayName: \"Week 2 - Day 2 - Bench\" / week: 2 / dayInWeek: 2 / duration: 3684s / exercises: {\n  Bench Press / 1x5 115lb, 1x5 132.5lb, 1x5 147.5lb @8, 5x5 115lb / warmup: 1x5 45lb, 1x3 85lb / target: 1x5 115lb, 1x5 132.5lb, 1x5 147.5lb @8+, 5x5 115lb\n  Lat Pulldown / 3x12 105lb / target: 3x12 105lb 90s\n  Lateral Raise / 3x13 10lb / target: 3x13 10lb 75s\n  Bicep Curl, EZ Bar / 3x10 65lb / target: 3x10 65lb 75s\n}"

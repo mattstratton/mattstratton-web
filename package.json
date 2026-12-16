@@ -21,7 +21,8 @@
     "@fontsource-variable/hanken-grotesk": "^5.2.8",
     "@fontsource-variable/jetbrains-mono": "^5.2.8",
     "astro": "^7.4.2",
-    "marked": "^18.0.5"
+    "marked": "^18.0.5",
+    "turndown": "^7.2.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",

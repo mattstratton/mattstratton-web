@@ -2,7 +2,7 @@
 // <main> content as markdown instead of HTML. Everyone else gets the normal page.
 // Runtime conversion (not build-time) so it covers every page with no build changes.
 import type { Config, Context } from "@netlify/edge-functions";
-import TurndownService from "npm:turndown@7.2.0";
+import TurndownService from "turndown";
 
 const td = new TurndownService({ headingStyle: "atx", codeBlockStyle: "fenced", bulletListMarker: "-" });
 td.remove(["script", "style", "svg", "nav", "button", "form"]);

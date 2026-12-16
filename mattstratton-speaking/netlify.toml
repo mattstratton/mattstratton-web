@@ -55,4 +55,4 @@
 [[headers]]
   for = "/*"
   [headers.values]
-    Link = '</sitemap-index.xml>; rel="sitemap"'
+    Link = '</sitemap-index.xml>; rel="sitemap", </llms.txt>; rel="describedby"'

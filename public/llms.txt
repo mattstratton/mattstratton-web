@@ -1,0 +1,19 @@
+# Matty Stratton
+
+> Matty Stratton writes about databases, data infrastructure, and building with AI on top of them, backed by 20+ years of running infrastructure (sysadmin, SRE, DevOps). He runs Developer Advocacy and Docs at Tiger Data.
+
+Every page also returns markdown when requested with `Accept: text/markdown`.
+
+## Key pages
+
+- [Home](https://www.mattstratton.com/): About, current projects, experience, and featured talks
+- [Writing](https://www.mattstratton.com/writing/): Evergreen posts on Postgres internals, data infrastructure, building with coding agents, and DevRel
+- [Archive](https://www.mattstratton.com/post/): 2,630 posts from 2001 to 2020, covering DevOps, ops culture, and conferences
+- [Newsletter](https://www.mattstratton.com/newsletter/): Archive of Uncommitted, Matty's monthly newsletter
+- [Fitness](https://www.mattstratton.com/fitness/): Workout history, personal records, and trends
+- [RSS feed](https://www.mattstratton.com/index.xml): Latest posts
+- [Sitemap](https://www.mattstratton.com/sitemap-index.xml): Every page on the site
+
+## Related
+
+- [Speaking archive](https://speaking.mattstratton.com/): Every conference talk since 2012, with slides, video, and transcripts. Has its own llms.txt: https://speaking.mattstratton.com/llms.txt

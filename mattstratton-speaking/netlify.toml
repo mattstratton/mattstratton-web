@@ -49,3 +49,10 @@
   for = "/thumbnails/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+# Agent discovery: advertise the sitemap via an RFC 8288 Link header on every response
+# (isitagentready.com "Link headers" check).
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Link = '</sitemap-index.xml>; rel="sitemap"'

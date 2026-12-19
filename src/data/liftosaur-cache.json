@@ -1,6 +1,10 @@
 {
-  "fetchedAt": "2026-12-18T17:26:11.531Z",
+  "fetchedAt": "2026-12-19T16:34:45.253Z",
   "records": [
+    {
+      "id": 1797629273090,
+      "text": "2026-12-18 21:27:53 +00:00 / program: \"5/3/1 - 5's PRO + FSL (Strength & Hypertrophy)\" / dayName: \"Week 3 - Day 1 - Squat\" / week: 3 / dayInWeek: 1 / duration: 1886s / exercises: {\n  Squat / 1x5 187.5lb, 1x5 212.5lb, 1x5 237.5lb @8, 2x5 187.5lb / warmup: 1x5 45lb, 1x5 85lb / target: 1x5 187.5lb, 1x5 212.5lb, 1x5 237.5lb @8+, 2x5 187.5lb\n}"
+    },
     {
       "id": 1797182502889,
       "text": "2026-12-13 17:21:42 +00:00 / program: \"5/3/1 - 5's PRO + FSL (Strength & Hypertrophy)\" / dayName: \"Week 2 - Day 4 - Overhead Press\" / week: 2 / dayInWeek: 4 / duration: 4424s / exercises: {\n  Overhead Press / 1x5 80lb, 1x5 92.5lb, 1x5 102.5lb @9.5, 5x5 80lb / warmup: 1x5 45lb / target: 1x5 80lb, 1x5 92.5lb, 1x5 102.5lb @8+, 5x5 80lb\n  Bent Over One Arm Row / 3x9|9 45lb / target: 3x9 45lb 90s\n  Bench Press, Dumbbell / 3x9 40lb / target: 3x9 40lb 90s\n  Lateral Raise / 2x13 10lb / target: 2x13 10lb 75s\n  Hammer Curl / 2x10|10 20lb / target: 2x10 20lb 75s\n}"
